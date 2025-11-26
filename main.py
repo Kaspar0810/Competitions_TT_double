@@ -68,7 +68,8 @@ from reportlab.lib.colors import *
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.lib.units import cm
 from reportlab.lib.enums import TA_CENTER, TA_LEFT
-from reportlab.platypus import TableStyle, Paragraph, SimpleDocTemplate
+from reportlab.platypus import TableStyle, Paragraph, SimpleDocTemplate, KeepTogether
+from reportlab.platypus import Table as PlatypusTable
 from reportlab.pdfgen.canvas import Canvas 
 from PyPDF2 import PdfMerger
 from main_window import Ui_MainWindow
@@ -20303,6 +20304,17 @@ my_win.lineEdit_pl1_s6.returnPressed.connect(focus)
 my_win.lineEdit_pl2_s6.returnPressed.connect(focus)
 my_win.lineEdit_pl1_s7.returnPressed.connect(focus)
 my_win.lineEdit_pl2_s7.returnPressed.connect(focus)
+# ===== переводит фокус на поле ввода счета в партии вкладки -пары-
+my_win.lineEdit_pl1_s1_double.returnPressed.connect(focus)
+my_win.lineEdit_pl1_s2_double.returnPressed.connect(focus)
+my_win.lineEdit_pl1_s3_double.returnPressed.connect(focus)
+my_win.lineEdit_pl1_s4_double.returnPressed.connect(focus)
+my_win.lineEdit_pl1_s5_double.returnPressed.connect(focus)
+my_win.lineEdit_pl2_s1_double.returnPressed.connect(focus)
+my_win.lineEdit_pl2_s2_double.returnPressed.connect(focus)
+my_win.lineEdit_pl2_s3_double.returnPressed.connect(focus)
+my_win.lineEdit_pl2_s4_double.returnPressed.connect(focus)
+my_win.lineEdit_pl2_s5_double.returnPressed.connect(focus)
 # ===== проверка правильность ввода цифр
 
 my_win.lineEdit_range_tours.returnPressed.connect(enter_print_begunki)
